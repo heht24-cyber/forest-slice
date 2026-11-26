@@ -1,0 +1,33 @@
+{
+  "dataset": "sklearn Wine",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "python": "3.12.14",
+  "train": 133,
+  "held_out": 45,
+  "correct": 44,
+  "cases": 3510,
+  "independent_certified": 2647,
+  "exact_certified": 2823,
+  "exact_only": 176,
+  "witnessed_changes": 687,
+  "replayed_pairwise_minima": 7020,
+  "first_flip": {
+    "sample": 141,
+    "features": [
+      "alcohol",
+      "malic_acid"
+    ],
+    "original_index": 2,
+    "winning_index": 1,
+    "replacement": [
+      11.029999732971191,
+      0.7400000095367432
+    ],
+    "votes": [
+      4,
+      15,
+      12
+    ]
+  }
+}
